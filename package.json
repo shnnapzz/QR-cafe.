@@ -1,0 +1,37 @@
+{
+  "name": "qr-cafe",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev":      "next dev",
+    "build":    "next build",
+    "start":    "next start",
+    "db:push":  "prisma db push",
+    "db:seed":  "tsx prisma/seed.ts",
+    "db:studio":"prisma studio",
+    "generate": "prisma generate"
+  },
+  "dependencies": {
+    "next":           "14.2.3",
+    "react":          "^18",
+    "react-dom":      "^18",
+    "@prisma/client": "^5.14.0",
+    "bcryptjs":       "^2.4.3",
+    "jose":           "^5.6.3",
+    "qrcode":         "^1.5.3",
+    "sharp":          "^0.33.4"
+  },
+  "devDependencies": {
+    "prisma":          "^5.14.0",
+    "tsx":             "^4.11.0",
+    "typescript":      "^5",
+    "@types/node":     "^20",
+    "@types/react":    "^18",
+    "@types/react-dom":"^18",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/qrcode":   "^1.5.5"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  }
+}
